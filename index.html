@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>TOYA Corporate Consulting Services</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="bizly.css">
+    <style>
+        .logo-img {
+            height: 64px;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar-wrapper" id="navbar">
+        <div class="site-header">
+            <div class="nav-left">
+                <ul>
+                    <li>
+                        <a href="#home" class="nav-link" data-page="home">Home</a>
+                    </li>
+                    <li>
+                        <a href="#about" class="nav-link" data-page="about">About</a>
+                    </li>
+                    <li>
+                        <a href="#values" class="nav-link" data-page="values">Our Values</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="logo-wrap">
+                <a href="#home">
+                    <div class="logo">
+                        <img src="images/Toyalogo.webp" alt="TOYA Logo" class="logo-img">
+
+                    </div>
+                </a>
+            </div>
+
+            <div class="nav-right">
+                <ul>
+                    <li>
+                        <a href="#services" class="nav-link" data-page="services">Services</a>
+                    </li>
+                    <li>
+                        <a href="#framework" class="nav-link" data-page="framework">Framework</a>
+                    </li>
+                    <li>
+                        <a href="#contact" class="nav-link" data-page="contact">contact</a>
+                    </li>
+                </ul>
+            </div>
+
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <div class="mobile-menu-overlay" id="mobileOverlay"></div>
+
+        <div class="mobile-menu" id="mobileMenu">
+            <ul>
+                <!-- Same order as desktop navbar: Home, About, Our Values, Services, Framework, Contact -->
+                <li>
+                    <a href="#home" class="mobile-link" data-page="home">Home</a>
+                </li>
+
+                <li>
+                    <a href="#about" class="mobile-link" data-page="about">About</a>
+                </li>
+
+                <li>
+                    <a href="#values" class="mobile-link" data-page="values">Our Values</a>
+                </li>
+
+                <li>
+                    <a href="#services" class="mobile-link" data-page="services">Services</a>
+                </li>
+
+                <li>
+                    <a href="#framework" class="mobile-link" data-page="framework">Framework</a>
+                </li>
+
+                <li>
+                    <a href="#contact" class="mobile-link" data-page="contact">Contact</a>
+                </li>
+            </ul>
+
+        </div>
+    </nav>
+
+
+
+    <!-- HOME / HERO -->
+    <main class="site-content">
+        <section id="home" class="hero">
+            <div class="container">
+                <h1>Building People-First Organizations That Grow with Purpose</h1>
+                <p class="lead">
+                    TOYA Corporate Consulting Services helps organizations align strategy, people,
+                    and purpose through Human Capital Consulting, Learning & Development, and
+                    Thought Leadership.
+                </p>
+                <p>
+                    Headquartered in Mysuru with operations in Bengaluru, TOYA partners with
+                    forward-looking organizations to build resilient workforces, strong leadership
+                    pipelines, and sustainable growth models.
+                </p>
+                <p><strong>We believe meaningful business success begins with empowered people.</strong></p>
+
+                <div class="hero-buttons">
+                    <a href="#services" class="btn btn-primary">Explore Our Services</a>
+                    <a href="#contact" class="btn btn-secondary">Talk to Us</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about" class="section">
+            <div class="container about-card-wrapper">
+
+                <div class="about-card">
+                    <h2>ABOUT TOYA</h2>
+                    <h3>Who We Are</h3>
+
+                    <p>
+                        TOYA Corporate Consulting Services Pvt Ltd (TCCS) is a purpose-driven consulting firm
+                        focused on strengthening organizations by transforming their people systems,
+                        leadership capability, and culture.
+                    </p>
+
+                    <p>
+                        We work at the intersection of business strategy and human potential, helping
+                        companies move from intent to impact.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="mv-circles">
+                <div class="circle-card">
+                    <h3>Our Mission</h3>
+                    <p>To enable sustainable growth through practical consulting and people-centric transformation.</p>
+                </div>
+
+                <div class="circle-card">
+                    <h3>Our Vision</h3>
+                    <p>To build responsible, resilient, purpose-led organizations across India and beyond.</p>
+                </div>
+            </div>
+            <section class="section bg-light" id="values">
+
+                <h2 class="values-heading">Our Values</h2>
+
+                <div class="values-fullwidth">
+                    <div class="values-grid-4">
+
+
+                        <div class="value-box integrity">
+                            <h3>Integrity</h3>
+                            <p>We lead with honesty, transparency, and accountability in everything we do.</p>
+                        </div>
+
+                        <div class="value-box empathy">
+                            <h3>Empathy</h3>
+                            <p>People before processes. We listen deeply and act with understanding.</p>
+                        </div>
+
+                        <div class="value-box impact">
+                            <h3>Impact</h3>
+                            <p>Measurable outcomes matter. We focus on results that create real value.</p>
+                        </div>
+
+                        <div class="value-box collaboration">
+                            <h3>Collaboration & Progress</h3>
+                            <p>
+                                We grow with our clients through partnership, continuous learning,
+                                and a commitment to innovation.
+                            </p>
+                        </div>
+                    </div>
+            </section>
+
+            <!-- SERVICES -->
+            <section id="services" class="section bg-light">
+                <div class="container">
+                    <h2>OUR SERVICES</h2>
+
+                    <div class="services-grid">
+
+                        <div class="service-card">
+                            <h3>Human Capital & Workforce Consulting</h3>
+                            <p>We design and strengthen HR systems that drive engagement and performance.</p>
+                            <h4>What we do</h4>
+                            <ul>
+                                <li>HR strategy & policy design</li>
+                                <li>Talent management & succession planning</li>
+                                <li>Employee engagement & culture building</li>
+                                <li>Leadership frameworks</li>
+                                <li>DEI advisory</li>
+                            </ul>
+                        </div>
+
+                        <div class="service-card">
+                            <h3>Learning & Development Solutions</h3>
+                            <p>We create learning journeys that build confidence, capability, and leadership readiness.
+                            </p>
+                            <h4>What we do</h4>
+                            <ul>
+                                <li>Leadership & people-manager programs</li>
+                                <li>Communication & soft skills training</li>
+                                <li>Emotional intelligence & mindset programs</li>
+                                <li>Industry-ready & future skills training</li>
+                                <li>Train-the-Trainer programs</li>
+                            </ul>
+                        </div>
+
+                        <div class="service-card">
+                            <h3>CSR & ESG Advisory</h3>
+                            <p>We help organizations create meaningful, compliant, and measurable social impact.</p>
+                            <h4>What we do</h4>
+                            <ul>
+                                <li>CSR strategy & policy design</li>
+                                <li>ESG frameworks & reporting</li>
+                                <li>NGO partnerships & impact measurement</li>
+                                <li>Workforce-linked CSR initiatives</li>
+                            </ul>
+                        </div>
+
+                        <div class="service-card">
+                            <h3>Organizational Strategy & Change</h3>
+                            <p>We support leaders in navigating growth, transformation, and change.</p>
+                            <h4>What we do</h4>
+                            <ul>
+                                <li>Organization design</li>
+                                <li>Change management</li>
+                                <li>Governance & performance frameworks</li>
+                                <li>Process optimization</li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-- FRAMEWORK -->
+            <section id="framework" class="section framework-dark">
+                <div class="container">
+
+                    <!-- Title -->
+                    <h2 class="framework-title">
+                        OUR APPROACH – THE TOYA 4P FRAMEWORK
+                    </h2>
+
+                    <!-- Subtitle -->
+                    <p class="framework-subtitle">
+                        A simple, practical model used across all engagements
+                    </p>
+
+                    <!-- 4P GRID -->
+                    <div class="framework-grid">
+
+                        <div class="framework-item">
+                            <div class="framework-circle p1">P1</div>
+                            <h3>Probe</h3>
+                            <p>Understand people, culture, and business context</p>
+                        </div>
+
+                        <div class="framework-item">
+                            <div class="framework-circle p2">P2</div>
+                            <h3>Plan</h3>
+                            <p>Co-create clear strategies and roadmaps</p>
+                        </div>
+
+                        <div class="framework-item">
+                            <div class="framework-circle p3">P3</div>
+                            <h3>Perform</h3>
+                            <p>Execute interventions with measurable KPIs</p>
+                        </div>
+
+                        <div class="framework-item">
+                            <div class="framework-circle p4">P4</div>
+                            <h3>Progress</h3>
+                            <p>Review, refine, and sustain outcomes</p>
+                        </div>
+
+                    </div>
+
+                    <!-- Footer Line -->
+                    <p class="framework-footer">
+                        This ensures every engagement delivers real, lasting impact.
+                    </p>
+
+                </div>
+            </section>
+
+
+            <!-- INITIATIVES -->
+            <section id="initiatives" class="section bg-light">
+                <div class="container center-section">
+
+                    <h2>INITIATIVES & THOUGHT LEADERSHIP</h2>
+
+                    <div class="timeline">
+
+                        <div class="timeline-item">
+                            <h3>Global HR Summit – Mysuru</h3>
+                            <p>
+                                Annual platform bringing together HR leaders, business heads,
+                                academicians, and policymakers to shape the future of work in Tier-2 India.
+                            </p>
+                        </div>
+
+                        <div class="timeline-item">
+                            <h3>TOYA HR Awards</h3>
+                            <p>
+                                Recognizing excellence in HR, leadership, learning, and people practices.
+                            </p>
+                        </div>
+
+                        <div class="timeline-item">
+                            <h3>Mysuru HR Insights Report</h3>
+                            <p>
+                                Research-led initiative capturing workforce trends across Mysuru
+                                and Bengaluru.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+            </section>
+
+
+
+            <!-- WHY TOYA -->
+            <section class="section why-toya">
+                <div class="container">
+
+                    <h2 class="centered-title">WHY TOYA</h2>
+
+                    <div class="why-grid">
+
+                        <div class="why-item">
+                            <h3>Purpose-Driven</h3>
+                            <p>Consulting rooted in values, not generic frameworks.</p>
+                        </div>
+
+                        <div class="why-item">
+                            <h3>Practical & Affordable</h3>
+                            <p>Designed for MSMEs and growing organisations.</p>
+                        </div>
+
+                        <div class="why-item">
+                            <h3>Local Insight, National View</h3>
+                            <p>Strong regional presence with a broader perspective.</p>
+                        </div>
+
+                        <div class="why-item">
+                            <h3>Outcome Focused</h3>
+                            <p>Measurable results, not just presentations.</p>
+                        </div>
+
+                        <div class="why-item">
+                            <h3>Long-Term Partnerships</h3>
+                            <p>We grow alongside our clients.</p>
+                        </div>
+
+                    </div>
+
+                </div>
+            </section>
+
+
+            <section class="section who-we-work-with">
+                <div class="container center-section">
+
+                    <h2>WHO WE WORK WITH</h2>
+
+                    <p class="audience-intro">
+                        We partner with organizations across sectors and growth stages.
+                    </p>
+
+                    <div class="audience-grid">
+                        <span class="audience-pill">SMEs & Mid-sized Corporates</span>
+                        <span class="audience-pill">Startups & Scale-ups</span>
+                        <span class="audience-pill">Educational Institutions</span>
+                        <span class="audience-pill">CSR Foundations & NGOs</span>
+                        <span class="audience-pill">Industry Bodies & Associations</span>
+                    </div>
+
+                </div>
+            </section>
+
+
+
+            <!-- CONTACT -->
+            <section id="contact" class="contact-split">
+                <!-- LEFT CONTENT -->
+                <div class="contact-left">
+                    <h2>CONTACT US</h2>
+
+                    <p class="contact-desc">
+                        TOYA Corporate Consulting Services Pvt. Ltd. offers expert Corporate
+                        Consulting with a Conscience, focusing on CSR Consulting to empower
+                        businesses that empower people. Our services include specialized Human
+                        Capital strategies and comprehensive Leadership Training, alongside
+                        tailored Workforce Consulting in Karnataka. Head Office – Mysuru
+                    </p>
+
+                    <a href="https://wa.me/919990941896" target="_blank" class="whatsapp-btn">
+                        Message us on WhatsApp
+                    </a>
+
+                    <div class="contact-info">
+                        <h4>Toya | Corporate Consulting Services Pvt Ltd Company in Mysore, Bangalore</h4>
+
+                        <p>
+                            No.1010, 2nd Floor, Surya Prasad Complex Udayaravi Road (above Woodlands) E & F Block,
+                            Kuvempunagar, Mysuru 570023
+                        </p>
+
+                        <p><strong>Phone:</strong> +91 9900941896</p>
+
+                        <div class="timings">
+                            <strong>Timings</strong>
+                            <p>Open today: 10:00 am – 07:00 pm</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT MAP -->
+                <div class="contact-map">
+                    <iframe
+                        src="https://www.google.com/maps?q=No.1010,+2nd+Floor,+Surya+Prasad+Complex+Udayaravi+Road+(above+Woodlands)+E+%26+F+Block,+Kuvempunagar,+Mysuru+570023&output=embed"
+                        loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </section>
+
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
